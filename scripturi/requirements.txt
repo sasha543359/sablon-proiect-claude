@@ -1,5 +1,13 @@
-python-docx
-docxtpl
-openpyxl
-pillow
-docx2pdf
+# Biblioteci Python pentru lucrul cu documente.
+# Instalează tot cu:  python -m pip install -r requirements.txt
+# (sau, mai simplu, dublu-clic pe INSTALARE.bat din rădăcina folderului)
+# pip sare automat peste ce e deja instalat și adaugă doar ce lipsește.
+
+python-docx     # creare/editare documente Word (.docx)
+docxtpl         # completare șabloane Word cu câmpuri {{ }}
+openpyxl        # creare/editare fișiere Excel (.xlsx)
+pillow          # imagini și logo-uri (redimensionare, inserare)
+docx2pdf        # conversie Word -> PDF (necesită Microsoft Word instalat)
+python-pptx     # creare prezentări PowerPoint (.pptx)
+matplotlib      # grafice și diagrame pentru rapoarte
+pdfplumber      # citire / extragere text și tabele din PDF-uri primite

@@ -8,14 +8,18 @@ Claude face singur ordinea, învață stilul firmei și ține minte de la o sesi
 
 ## Instalare (o singură dată pe calculator)
 
-1. **Git** — descarcă de la https://git-scm.com (Next, Next, Finish).
-2. **Python** — descarcă de la https://python.org și bifează **„Add Python to PATH"** la instalare.
-3. **Bibliotecile pentru documente** — deschide PowerShell și rulează:
-   ```
-   python -m pip install python-docx docxtpl openpyxl pillow docx2pdf
-   ```
-   (Pentru PDF e nevoie de **Microsoft Word** instalat.)
+1. **Python** — descarcă de la https://python.org și bifează **„Add Python to PATH"** la instalare.
+   *(Singurul lucru obligatoriu pentru biblioteci. Restul vine mai jos.)*
+2. **Bibliotecile pentru documente** — **dublu-clic pe `INSTALARE.bat`** din folder.
+   Le instalează singur și sare automat peste cele deja prezente.
+   *(Variantă manuală în PowerShell: `python -m pip install -r scripturi/requirements.txt`)*
+3. **Git** — descarcă de la https://git-scm.com (Next, Next, Finish). *(Sau folosește „Download ZIP".)*
 4. **Claude Code** — instalează-l conform instrucțiunilor Anthropic (`claude`).
+5. **Microsoft Word** — necesar doar pentru conversia Word → PDF.
+
+### Ce instalează `INSTALARE.bat`
+`python-docx` (Word), `docxtpl` (șabloane Word), `openpyxl` (Excel), `pillow` (imagini),
+`docx2pdf` (Word→PDF), `python-pptx` (PowerPoint), `matplotlib` (grafice), `pdfplumber` (citit PDF-uri).
 
 ---
 
