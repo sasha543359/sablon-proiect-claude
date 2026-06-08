@@ -1,0 +1,22 @@
+═══════════════════════════════════════════════════════════════════════
+  PROMPT 3 — CONTINUARE (se rulează la fiecare PORNIRE următoare a proiectului)
+  Copiază tot textul de mai jos și lipește-l în Claude Code.
+═══════════════════════════════════════════════════════════════════════
+
+Începem o sesiune nouă de lucru pe acest proiect. Înainte să faci orice altceva,
+citește din nou CLAUDE.md și STATUS.md din acest folder și memoria ta internă a
+proiectului.
+
+Apoi spune-mi pe scurt, ca să confirm că memoria s-a încărcat corect:
+1. Despre ce e proiectul
+2. Ce reguli de design (branding) trebuie respectate — font, culori, logo, structură
+3. Ce s-a făcut până acum
+4. Care sunt următorii pași
+5. Ce întrebări deschise existau
+6. Ce fișiere de memorie ai citit (cu calea completă) și data ultimei actualizări
+   din STATUS.md
+
+Dacă ceva lipsește sau nu se potrivește în fișierele de memorie, spune-mi clar
+în loc să presupui. Așteaptă confirmarea mea că rezumatul e corect înainte să
+continui să lucrezi. Apoi propune-mi de unde reluăm, pe baza secțiunii
+„Următorii pași" din STATUS.md.

@@ -1,0 +1,30 @@
+═══════════════════════════════════════════════════════════════════════
+  PROMPT 2 — SALVARE (se rulează ÎNAINTE de a închide, la finalul fiecărei sesiuni)
+  Copiază tot textul de mai jos și lipește-l în Claude Code.
+═══════════════════════════════════════════════════════════════════════
+
+Închei sesiunea de lucru. Salvează ACUM tot ce este nevoie ca data viitoare să
+continuăm fără să pierdem nimic. Chiar scrie fișierele, nu doar descrie ce ai face.
+
+Listă de salvare (în ordine):
+1. Actualizează CLAUDE.md dacă au apărut reguli sau decizii noi de design ori de
+   proces.
+
+2. Actualizează STATUS.md: ADAUGĂ o intrare nouă datată cu ziua de azi
+   (NU șterge istoricul anterior), sub cele trei titluri:
+   - Ce e gata: ce am terminat azi
+   - Următorii pași: sarcini concrete și acționabile pentru sesiunea următoare
+     (ex: „Finalizează secțiunea 3 din oferta pentru clientul X")
+   - Întrebări deschise / decizii în așteptare
+
+3. Dacă ceva important a fost discutat DOAR în conversație (o decizie, o
+   preferință a clientului) și nu apare în niciun fișier, scrie-l acum în
+   CLAUDE.md sau STATUS.md.
+
+4. Salvează în memoria ta internă a proiectului ce ai învățat în această sesiune.
+
+5. Verifică dacă CLAUDE.md conține linia `@STATUS.md` la început; dacă lipsește,
+   adaug-o.
+
+La final, arată-mi în chat: lista fișierelor create/modificate (cu calea
+completă), ce ai salvat în memorie și primii 3 pași următori.

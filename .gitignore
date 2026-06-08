@@ -1,0 +1,17 @@
+# Documentele generate sunt per-proiect — nu se urcă în șablon
+Rezultate/*
+!Rezultate/.gitkeep
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fișiere de editor / IDE
+.vs/
+.vscode/
+.idea/
+
+# Fișiere de sistem
+Thumbs.db
+.DS_Store
+desktop.ini

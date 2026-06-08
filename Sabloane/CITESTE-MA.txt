@@ -1,0 +1,22 @@
+Pune AICI șabloanele firmei. Brandingul se face O SINGURĂ DATĂ aici, în șablon —
+scripturile doar completează datele. Așa fiecare document iese identic ca design.
+
+1) template.docx — un document Word cu brandingul firmei:
+   - logo în antet, fonturile firmei, culorile de brand, subsol cu nr. pagină.
+   - În locurile care se schimbă de la un document la altul, scrie un cod între
+     acolade duble, exact așa:   {{ nume_camp }}
+   Exemplu, scris direct în document în Word:
+        Titlu proiect: {{ titlu_proiect }}
+        Client:        {{ client }}
+        Sumă grant:    {{ suma }}
+        Data:          {{ data }}
+   (Numele dintre acolade = cheile din scriptul genereaza_word.py.)
+
+2) template.xlsx — un fișier Excel cu brandingul firmei (logo, culori, anteturi,
+   lățimi de coloane, antet/subsol de tipărire). Scriptul scrie doar în celule.
+
+3) logo.png — logo-ul firmei, dacă e nevoie separat.
+
+SFAT: folosește fonturi care au diacriticele românești corecte: Calibri, Cambria,
+Times New Roman, Arial sau Segoe UI. Salvează totul cu diacritice cu virgulă jos
+(ș, ț), nu cu sedilă (ş, ţ).

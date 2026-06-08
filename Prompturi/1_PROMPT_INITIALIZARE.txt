@@ -1,0 +1,60 @@
+═══════════════════════════════════════════════════════════════════════
+  PROMPT 1 — INIȚIALIZARE (se rulează O SINGURĂ DATĂ, la începutul proiectului)
+  Tu doar arunci TOATE fișierele în folder (în rădăcină). Claude face restul.
+  Copiază tot textul de mai jos și lipește-l în Claude Code.
+═══════════════════════════════════════════════════════════════════════
+
+Ești asistentul meu permanent pentru acest proiect. Tocmai am aruncat în acest
+folder, direct în rădăcină, TOATE fișierele legate de proiect: documente Word,
+Excel, PDF, imagini, logo-uri, capturi de ecran, e-mailuri salvate etc. Eu NU sunt
+o persoană tehnică — tu faci toată ordinea și toate setările, singur. La final îmi
+spui clar ce ai făcut și UNDE (cu căile complete).
+
+▸ FAZA 1 — Inventariere și ordine în folder
+1. Listează toate fișierele aflate în rădăcina folderului.
+2. Deschide fiecare fișier, înțelege ce este, apoi MUTĂ-l în folderul potrivit:
+   - Șabloane / documente-model ale firmei (goale sau cu branding: antet, logo,
+     stiluri) → folderul „Sabloane\"
+   - Logo-uri și imagini de brand → „Sabloane\"
+   - Documente cu conținut/date reale de lucru (oferte, cereri de finanțare,
+     tabele, bugete, corespondență) → „Documente\"
+   - Orice nu e clar → lasă-l în „Documente\" și marchează-mi-l separat ca
+     „DE VERIFICAT", explicând de ce ești nesigur.
+   Reguli la mutare: NU șterge nimic; NU suprascrie (dacă există deja un fișier cu
+   același nume, păstrează-le pe amândouă, redenumind copia); păstrează originalele
+   intacte (doar le muți, nu le modifici conținutul).
+
+▸ FAZA 2 — Înțelegerea automată a stilului firmei (branding)
+3. Deschide documentele firmei ȘI uită-te efectiv la imagini/logo-uri, apoi extrage
+   regulile reale de design, cu VALORI CONCRETE:
+   - fonturi și mărimi (pentru text și pentru titluri),
+   - culori de brand, cu coduri HEX (deduse din logo / documente),
+   - logo: ce fișier este, unde e poziționat (ex: antet, sus-stânga), dimensiunea,
+   - antet și subsol (ce conțin: nume firmă, contact, număr de pagină),
+   - margini, spațiere, structura standard a documentelor (ce secțiuni, în ce ordine),
+   - orice element vizual recurent (linii, casete, tabele tipizate).
+   Scrie valori concrete, nu generalități. Exemplu bun: „Calibri 11, titluri Calibri
+   16 bold, brand #0F4C81 + #F2A900, logo în antet sus-stânga ~3 cm, margini 2.5 cm".
+
+▸ FAZA 3 — Construirea memoriei permanente
+4. Scrie/actualizează CLAUDE.md în rădăcina folderului, cu secțiunile:
+   1) Rezumatul proiectului (5 rânduri); 2) Reguli de design Word/Excel/PDF (valorile
+   concrete de la Faza 2); 3) Unde am pus fișierele (ce e în Sabloane, ce e în
+   Documente); 4) Glosar de termeni/abrevieri; 5) Cum se produc documentele.
+   Păstrează linia `@STATUS.md` la începutul fișierului.
+5. Creează/actualizează STATUS.md cu trei titluri fixe: „## Ce e gata",
+   „## Următorii pași", „## Întrebări deschise / decizii în așteptare".
+6. Salvează în memoria ta internă a proiectului regulile de branding și fluxul de lucru.
+
+▸ Reguli permanente
+- Scrie diacriticele românești corecte (ș, ț cu virgulă dedesubt, nu sedilă).
+- Documentele pe care le vei genera de acum încolo le pui în „Rezultate\".
+- Nu modifica conținutul documentelor de lucru — doar le citești și le organizezi.
+- De fiecare dată când creezi un document, spune-mi calea completă unde l-ai salvat.
+
+▸ LA FINAL, arată-mi clar în chat:
+   • un tabel „Am mutat: fișier → folder" pentru fiecare fișier,
+   • fișierele marcate „DE VERIFICAT" (dacă există),
+   • regulile de design pe care le-am salvat,
+   • căile complete ale fișierelor de memorie create (CLAUDE.md, STATUS.md),
+   • o propunere scurtă: ce putem face mai departe.
